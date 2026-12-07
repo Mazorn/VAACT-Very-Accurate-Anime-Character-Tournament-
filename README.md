@@ -100,7 +100,7 @@ Yusei : 0%
 
 Jack : 100%
 
-Yuma : 0%
+Yuma : 75%
 
 Kite : 0%
 
